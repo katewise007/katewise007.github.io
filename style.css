@@ -1,0 +1,105 @@
+*{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    margin: 0px 7% 0px 7%;
+}
+
+#intro{
+    font-size: 130px;
+    text-align: center;
+    margin-top: 10%;
+    color: rgb(0, 94, 255);
+    text-shadow: 0px 0px 25px rgb(0, 94, 255);
+    transition: transform 0.9s;
+}
+
+#intro:hover{
+    transform: scale(.9);
+    transition: 0.5s;
+}
+
+hr{
+    width: 90%;
+    margin: auto;
+    border: 1px solid rgb(0, 94, 255);
+}
+
+header{
+    padding-bottom: 10px;
+}
+
+main{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+}
+
+main p{
+    font-size: 25px;
+    margin-left: 25px;
+}
+
+main ul{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main img{
+    height: 50px;
+    transition: .5s;
+    padding: 0px 30px 0px 30px;
+}
+
+main img:hover{
+    transform: scale(1.5);
+    transition: .5s;
+}
+
+h2,
+h3{
+    font-size: 40px;
+    text-align: left;
+    color: rgb(0, 94, 255);
+    text-shadow: 0px 0px 5px rgb(0, 94, 255);
+}
+
+footer{
+    padding: 5% 0 5% 0;
+    margin-bottom: 10%;
+    margin-left: 25px;
+}
+
+footer h3 {
+        margin-left: 25px;
+}
+
+footer a{
+    color: white;
+    transition: .1s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer a:hover{
+    font-size: 20px;
+    color: rgb(0, 94, 255);
+    transition: .3s;
+}
